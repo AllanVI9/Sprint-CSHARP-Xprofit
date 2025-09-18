@@ -1,0 +1,14 @@
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\bin\Debug\net8.0\SprintXP.exe
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\bin\Debug\net8.0\SprintXP.deps.json
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\bin\Debug\net8.0\SprintXP.runtimeconfig.json
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\bin\Debug\net8.0\SprintXP.dll
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\bin\Debug\net8.0\SprintXP.pdb
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.AssemblyInfoInputs.cache
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.AssemblyInfo.cs
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.csproj.CoreCompileInputs.cache
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.dll
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\refint\SprintXP.dll
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.pdb
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\SprintXP.genruntimeconfig.cache
+D:\DOCUMENTS\FACUL\FIAP Faculdade\C#\Sprint3\SprintXP\SprintXP\obj\Debug\net8.0\ref\SprintXP.dll
