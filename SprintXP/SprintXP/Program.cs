@@ -48,10 +48,10 @@ class Program
         while (!voltar)
         {
             Console.Clear();
-            Console.WriteLine("1 - Create");
-            Console.WriteLine("2 - Read");
-            Console.WriteLine("3 - Update");
-            Console.WriteLine("4 - Delete");
+            Console.WriteLine("1 - Criar novo investidor");
+            Console.WriteLine("2 - Listar investidores");
+            Console.WriteLine("3 - Atualizar investidor");
+            Console.WriteLine("4 - Deletar Investidor");
             Console.WriteLine("5 - Voltar");
             Console.Write("Escolha uma opção: ");
             var opcao = Console.ReadLine();
@@ -68,13 +68,13 @@ class Program
                     Console.Write("Digite o saldo (ex: R$20.000): ");
                     var saldoCreate = Console.ReadLine();
 
-                    Console.Write("Digite a % de ações (ex: 40%): ");
+                    Console.Write("Digite a % investida em ações (ex: 40%): ");
                     var acoesCreate = Console.ReadLine();
 
-                    Console.Write("Digite a % de renda fixa (ex: 40%): ");
+                    Console.Write("Digite a % investida em renda fixa (ex: 40%): ");
                     var rendaFixaCreate = Console.ReadLine();
 
-                    Console.Write("Digite a % de fundos imobiliários (ex: 20%): ");
+                    Console.Write("Digite a % investida em fundos imobiliários (ex: 20%): ");
                     var fundosCreate = Console.ReadLine();
 
                     var novoItem = new Item
@@ -113,13 +113,13 @@ class Program
                     Console.Write("Novo saldo (ex: R$20.000): ");
                     var saldoUpdate = Console.ReadLine();
 
-                    Console.Write("Nova % de ações (ex: 40%): ");
+                    Console.Write("Nova % investida em ações (ex: 40%): ");
                     var acoesUpdate = Console.ReadLine();
 
-                    Console.Write("Nova % de renda fixa (ex: 40%): ");
+                    Console.Write("Nova % investida em renda fixa (ex: 40%): ");
                     var rendaFixaUpdate = Console.ReadLine();
 
-                    Console.Write("Nova % de fundos imobiliários (ex: 20%): ");
+                    Console.Write("Nova % investida em fundos imobiliários (ex: 20%): ");
                     var fundosUpdate = Console.ReadLine();
 
                     var itemUpdate = new Item
